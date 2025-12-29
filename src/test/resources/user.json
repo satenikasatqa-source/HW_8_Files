@@ -1,0 +1,11 @@
+{
+  "id": 101,
+  "username": "booker12",
+  "email": "rachel.booker@example.com",
+  "orders": [
+    {
+      "orderId": "A-1001",
+      "createdAt": "2025-12-29"
+    }
+  ]
+}
